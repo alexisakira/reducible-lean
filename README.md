@@ -1,9 +1,8 @@
-# Lean proofs for "The effect of reducible Markov modulation on tail probabilities"
+# Lean proofs for "Reducible Markov modulation, pole order, and tail behavior in random growth models"
 
 Machine-checked proofs (Lean 4 + Mathlib) of the matrix-analytic results in
 
-* Beare and Toda, "[The effect of reducible Markov modulation on tail probabilities in models of
-  random growth](https://doi.org/10.1017/jpr.2026.10105)", *Journal of Applied Probability*.
+* Beare and Toda, "[Reducible Markov modulation, pole order, and tail behavior in random growth models](https://doi.org/10.1017/jpr.2026.10105)", *Journal of Applied Probability*.
 
 Sections 2 and 3 of the paper (Proposition 2.1, Lemmas 2.2–2.4, 3.2, 3.3, Theorem 3.1 and
 Rothblum's index theorem, Theorem 3.4) are formalized. Section 4 (applications to Markov
