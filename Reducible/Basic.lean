@@ -20,7 +20,7 @@ modulation on tail probabilities in models of random growth" (J. Appl. Probab., 
 * `maxChainLength M`: the length of the longest chain of classes.
 * `IsPoleOfOrder f a d`, `HasRemovableSingAt f a`: `a` is a pole of order `d` of `f`, or a
   removable singularity, stated as limits (for meromorphic `f` these agree with the usual
-  notions; see `isPoleOfOrder_iff_meromorphicOrderAt`).
+  notions).
 -/
 
 open Matrix Finset Filter Topology
