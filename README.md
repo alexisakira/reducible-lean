@@ -41,7 +41,6 @@ assumption is spelled out in the Lean files, with comments that follow the paper
 | `Reducible/Main.lean` | Theorem 3.1 |
 | `Reducible/Rothblum.lean` | Theorem 3.4 (Rothblum), as a corollary of Theorem 3.1 |
 | `ROADMAP.md` | Status of every result, and modeling choices |
-| `LICENSE` | Apache License 2.0 |
 | `PaperResults.lean` | Lists each result, in paper order, with the Lean theorems that prove it, and checks their axioms |
 | `.github/workflows/lean.yml` | CI: builds the project and runs `PaperResults.lean` on every push |
 | `CITATION.cff` | How to cite (GitHub's "Cite this repository" button) |
