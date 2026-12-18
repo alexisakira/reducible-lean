@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these Lean proofs, please cite the paper below."
+title: 'Lean proofs for "Reducible Markov modulation, pole order, and tail behavior in random growth models"'
+type: software
+authors:
+  - family-names: Toda
+    given-names: "Alexis Akira"
+repository-code: "https://github.com/alexisakira/reducible-lean"
+license: Apache-2.0
+keywords:
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - economics
+preferred-citation:
+  type: article
+  title: "Reducible Markov modulation, pole order, and tail behavior in random growth models"
+  authors:
+    - family-names: Beare
+      given-names: "Brendan K."
+    - family-names: Toda
+      given-names: "Alexis Akira"
+  journal: "Journal of Applied Probability"
+  year: 2026
+  doi: "10.1017/jpr.2026.10105"
